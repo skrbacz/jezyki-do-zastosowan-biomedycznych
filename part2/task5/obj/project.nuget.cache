@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "LpAq+Csq8jQ=",
+  "success": true,
+  "projectFilePath": "D:\\Programming\\magisterka\\sem2\\jpdzb\\c#\\part2\\task5\\task5.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\oliwi\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\oliwi\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\oliwi\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512",
+    "C:\\Users\\oliwi\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\9.0.23\\microsoft.netcore.app.host.win-x64.9.0.23.nupkg.sha512"
+  ],
+  "logs": []
+}

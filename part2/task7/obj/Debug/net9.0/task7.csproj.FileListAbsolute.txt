@@ -1,0 +1,15 @@
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\bin\Debug\net9.0\task7.exe
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\bin\Debug\net9.0\task7.deps.json
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\bin\Debug\net9.0\task7.runtimeconfig.json
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\bin\Debug\net9.0\task7.dll
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\bin\Debug\net9.0\task7.pdb
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\task7.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\task7.AssemblyInfoInputs.cache
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\task7.AssemblyInfo.cs
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\task7.csproj.CoreCompileInputs.cache
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\task7.sourcelink.json
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\task7.dll
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\refint\task7.dll
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\task7.pdb
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\task7.genruntimeconfig.cache
+D:\Programming\magisterka\sem2\jpdzb\c#\part2\task7\obj\Debug\net9.0\ref\task7.dll
